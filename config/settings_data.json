@@ -118,11 +118,10 @@
         "blocks": {
           "announcement_ehhKjN": {
             "type": "announcement",
-            "disabled": true,
             "settings": {
-              "text": "Limited-Time KangaBOO Pouch Is Here!",
+              "text": "20% off Keke Activity Bags! Discount automatically applied 🎉",
               "color_scheme": "accent-1",
-              "link": "https://kekekid.com/products/limited-time-keke-bag%C2%AE-halloween-pouch?srsltid=AU7gw4Uywa2RBMJEA8Dp2Ynll7j3ANdomMlKtdE9nfBMuR2OrCcDinsW"
+              "link": "shopify://products/the-keke-bag"
             }
           },
           "announcement_BBxchL": {
