@@ -39,12 +39,22 @@
             "columns_desktop": 3,
             "justify": "left"
           }
+        },
+        "collection_QTkAcG": {
+          "type": "collection",
+          "settings": {
+            "collection": "add-on-patches",
+            "heading": "Add On Patches",
+            "columns_desktop": 2,
+            "justify": "center"
+          }
         }
       },
       "block_order": [
         "featured",
         "row-1",
-        "row-2"
+        "row-2",
+        "collection_QTkAcG"
       ],
       "settings": {
         "title": "Shop",
